@@ -36,7 +36,6 @@
 * Application Case：[Making Elevators Go Faster!](https://f.nkugame.com/#/ApplicationCase/as1)
 * Application Case：[Robots Took the Job of Camel-Racing Jockeys for Societal Benefits](https://f.nkugame.com/#/ApplicationCase/as2)
 * Application Case：[Amazon Go Is Open for Business](https://f.nkugame.com/#/ApplicationCase/as3)
-* Application Case：[Golden Ratio](https://youtu.be/UY2EFPSQYgE)
 
 
 # 大纲
