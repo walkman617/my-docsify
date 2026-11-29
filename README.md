@@ -9,7 +9,7 @@
 
 **参加赛事：** [2026动感地带AI+高校创智计划](https://ai.migudm.cn/interactive/match/home)。
 
-**作品提交：** 待定。
+**作品提交：**[团队与作品](https://docs.qq.com/form/page/DYk9JQ3dabXFST3dP)
 
 
 # 教材
