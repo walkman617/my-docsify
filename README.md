@@ -30,7 +30,8 @@
 # 作业
 * 作业1：[投资组合](https://f.nkugame.com/#/Practices/Problem1)
 * 作业2：[数据集市](https://f.nkugame.com/#/Practices/Problem2)
-* 作业3：[数据分析与可视化](https://f.nkugame.com/#/Practices/Problem3)
+* 作业3：[城市租房数据分析与可视化](https://f.nkugame.com/#/Practices/Problem3)
+* 作业4：[产品满意度分析](https://f.nkugame.com/#/Practices/Problem4)
 
 # 案例
 * Application Case：[Making Elevators Go Faster!](https://f.nkugame.com/#/ApplicationCase/as1)
