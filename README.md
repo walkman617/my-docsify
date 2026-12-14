@@ -25,7 +25,8 @@
 * Chapter 4：[Descriptive Analytics II: Business Intelligence, Data Warehousing, and Visualization](https://docs.qq.com/slide/DYkpOcUdRQ0RtcW1P)
 * Chapter 5：[Predictive Analytics I: Data Mining Process, Methods, and Algorithms](https://docs.qq.com/slide/DYmFMYm5tck52cEJo)
 * Chapter 6：[Predictive Analytics II: Text, Web, and Social Media Analytics](https://docs.qq.com/slide/DYk53TENVVmZIRGxo)
-* Chapter 7：[Deep Learning and Cognitive Computing](https://docs.qq.com/slide/DYk1ubmRnekJCa1hS)
+* Chapter 7：[Predictive Analytics III: Deep Learning and Cognitive Computing](https://docs.qq.com/slide/DYk1ubmRnekJCa1hS)
+* Chapter 8：[Prescriptive Analytics: Optimization and Simulation](https://docs.qq.com/slide/DYkFnSURMVkxscE9z)
 
 # 作业
 * 作业1：[投资组合](https://f.nkugame.com/#/Practices/Problem1)
