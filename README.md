@@ -32,6 +32,7 @@
 * 作业2：[数据集市](https://f.nkugame.com/#/Practices/Problem2)
 * 作业3：[城市租房数据分析与可视化](https://f.nkugame.com/#/Practices/Problem3)
 * 作业4：[产品满意度分析](https://f.nkugame.com/#/Practices/Problem4)
+* 作业5：[神经网络模型](https://f.nkugame.com/#/Practices/Problem5)
 
 # 案例
 * Application Case：[Making Elevators Go Faster!](https://f.nkugame.com/#/ApplicationCase/as1)
